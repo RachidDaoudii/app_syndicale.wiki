@@ -1,7 +1,5 @@
 ceci est une brève explication pour chacun des points de terminaison d'authentification.
 
-# Route public
-
 ### POST api/auth/registre:
 Permet aux nouveaux utilisateurs de s'inscrire sur l'application, en fournissant les détails nécessaires tels que le nom, l'adresse e-mail et rôle et téléphone le mot de passe. La vérification de l'e-mail est requise lors de l'inscription pour garantir la propriété de l'e-mail fourni.
 
