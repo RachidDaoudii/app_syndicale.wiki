@@ -18,17 +18,12 @@ Cors est un middleware pour Express qui permet le partage de ressources cross-or
 #### Jest:
 Jest est un framework de test JavaScript populaire développé par Facebook. Il est principalement utilisé pour tester des applications React, mais il peut également être utilisé pour des projets Node.js ou d'autres projets JavaScript.
 
-#### nodeMailer:
-Nodemailer est un module d'envoi d'emails avec Node.js. Il vous permet d'envoyer des notifications par e-mail et d'autres messages à partir de votre application, ce qui en fait un composant essentiel pour la communication par e-mail.
 
 #### Cookie-parser:
 Cookie-parser est un middleware pour analyser les cookies dans Express. Il simplifie la gestion des cookies, facilitant ainsi le travail avec le stockage de données côté client.
 
 #### dotenv:
 Dotenv est un module sans dépendance qui charge les variables d'environnement d'un fichier .env dans process.env. Il simplifie la gestion de la configuration en séparant les données sensibles du code.
-
-#### Swagger:
-Swagger est un ensemble d'outils open source qui permet de concevoir, de créer, de documenter et de consommer des services web RESTful.
 
 ## dépendances parti FrontEnd
 
@@ -38,8 +33,6 @@ React js est une bibliothèque JavaScript développée par Facebook, focalisée 
 #### React Router dom: 
 react router dom est une bibliothèque populaire pour gérer la navigation dans les applications React. C'est une extension de la bibliothèque react-router et est spécifiquement conçue pour les applications web qui utilisent le DOM (Document Object Model).
 
-#### React Hook Form:
-react hook form est une bibliothèque React qui simplifie la gestion des formulaires. Elle se base sur l'utilisation de hooks, une fonctionnalité introduite dans React pour gérer l'état et le cycle de vie dans les composants fonctionnels.
 
 #### React-toastify:
 react toastify est une bibliothèque React populaire utilisée pour afficher des notifications (toasts) dans vos applications web. Les toasts sont des messages d'information qui apparaissent généralement en haut ou en bas de l'écran et fournissent une brève rétroaction à l'utilisateur.
@@ -47,5 +40,3 @@ react toastify est une bibliothèque React populaire utilisée pour afficher des
 #### React Toolkit:
 Redux Toolkit est une bibliothèque officielle conçue pour simplifier le processus de gestion de l'état avec Redux. Elle fournit un ensemble d'outils et de conventions pour accélérer le développement d'applications Redux, tout en réduisant la quantité de code boilerplate nécessaire.
 
-#### MDB:
-MDB (Material Design for Bootstrap) est une bibliothèque qui combine le framework Bootstrap avec les principes du Material Design de Google. MDB est développé par MDBootstrap, et il fournit un ensemble complet de composants, styles et fonctionnalités pour créer des interfaces utilisateur modernes et réactives.
